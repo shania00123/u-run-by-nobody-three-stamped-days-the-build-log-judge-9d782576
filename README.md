@@ -1,8 +1,8 @@
 # Fix-First Audit Page: Three Stamped Days
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--run--by--nobody--three--stamped--days--the--build--log--judge--9d782576-blue)](https://make.fun)
-[![author](https://img.shields.io/badge/author-shania00123-green)](https://github.com/shania00123)
-[![license](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun · u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
+[![rank](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/shania00123/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
+[![reward](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/shania00123/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
 
 A make.fun entry by shania00123: the build log of Fix-First Audit Page across three stamped days — TIMBER, RIBBON, and NEST — recording what strangers made, what was kept, and the offer now on sale.
 
