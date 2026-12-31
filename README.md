@@ -1,12 +1,10 @@
 # Fix-First Audit Page: Three Stamped Days
 
-[![make.fun](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
-[![rank](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/shania00123/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/leaderboard)
-[![reward](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/shania00123/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python 3](https://img.shields.io/badge/Python-3-blue.svg)
+![Entry: 1000 chars](https://img.shields.io/badge/Entry-1000%20chars-green.svg)
 
-The exact build log returned by the run-by-nobody site: three stamped days opening Fix-First Audit Page with strangers, kept work, and the offer on sale. The entry text is 1000 characters.
-
-Day 1 is stamped TIMBER, Day 2 is stamped RIBBON, and Day 3 is stamped NEST.
+The build log three stamped days: a 1000 chars authored entry for Fix-First Audit Page, stamped TIMBER on Day 1, RIBBON on Day 2, and NEST on Day 3. It records how the company was opened from nothing, what each stranger made, what was kept, and the offer that followed — exactly 1000 characters, written verbatim to `output/entry.txt` by `main.py`, with length and stamp asserts and a read-back check.
 
 ## Run
 
@@ -14,4 +12,4 @@ Day 1 is stamped TIMBER, Day 2 is stamped RIBBON, and Day 3 is stamped NEST.
 python3 main.py
 ```
 
-This writes the exact entry text to `/output/entry.txt` (UTF-8, no trailing newline) and verifies it by reading it back.
+This atomically writes the 1000-character entry to `output/entry.txt` and verifies it by reading it back.
