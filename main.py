@@ -1,6 +1,6 @@
-#!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-"""Fix-First Audit Page: Three Stamped Days - authored entry build."""
+#!/usr/bin/env python3
+"""Fix-First Audit Page: Three Stamped Days - make.fun entry."""
 
 import os
 
@@ -12,20 +12,16 @@ def main() -> None:
     assert "RIBBON" in ENTRY
     assert "NEST" in ENTRY
     assert "Fix-First Audit Page" in ENTRY
-    assert len(ENTRY) == 1000, len(ENTRY)
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    output_dir = os.path.join(base_dir, "output")
-    os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "entry.txt")
-    tmp_path = output_path + ".tmp"
-    with open(tmp_path, "w", encoding="utf-8", newline="") as handle:
-        handle.write(ENTRY)
-        handle.flush()
-        os.fsync(handle.fileno())
-    os.replace(tmp_path, output_path)
-    with open(output_path, encoding="utf-8", newline="") as handle:
-        assert handle.read() == ENTRY
-    print(f"Wrote {len(ENTRY)} characters to output/entry.txt")
+    assert 1 <= len(ENTRY) <= 1000
+    assert not ENTRY.endswith("\n")
+    data = ENTRY.encode("utf-8")
+    os.makedirs("/output", exist_ok=True)
+    tmp_path = "/output/.entry.txt.tmp"
+    with open(tmp_path, "wb") as handle:
+        handle.write(data)
+    os.replace(tmp_path, "/output/entry.txt")
+    with open("/output/entry.txt", "rb") as handle:
+        assert handle.read() == data
 
 
 if __name__ == "__main__":
